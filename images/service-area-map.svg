@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-label="Stylized Boston and New England service area map">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2fbff"/>
+      <stop offset="1" stop-color="#c7ecff"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e7f4fb"/>
+    </linearGradient>
+    <linearGradient id="coverage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1aa9ee" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#0a78bd" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#08324d" flood-opacity="0.14"/>
+    </filter>
+    <filter id="pinShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#08324d" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="url(#water)"/>
+  <path d="M0 0h1400v900H0z" fill="#f9fdff" opacity=".5"/>
+  <path d="M932 0c-38 102-26 202 34 303 58 99 62 197 13 296-43 88-27 193 56 301h365V0z" fill="#b6e2f7" opacity=".82"/>
+  <path d="M216 96c126-39 263-39 395-4 126 33 231 94 338 159 82 49 173 99 270 101 64 2 121-17 181-42v590H0V167c74-8 143-49 216-71z" fill="url(#land)"/>
+  <path d="M0 263c145-20 271-94 415-93 142 1 260 73 394 120 158 55 326 32 453-63 38-28 80-53 138-64v737H0z" fill="#ffffff" opacity=".58"/>
+  <g fill="none" stroke="#93cce8" stroke-width="4" opacity=".64">
+    <path d="M62 235c115 14 217-34 330-50 128-18 245 20 363 72 98 44 211 88 317 60 62-17 109-54 172-68"/>
+    <path d="M108 383c139-9 257-72 398-69 140 4 251 64 380 94 145 34 283 8 407-70"/>
+    <path d="M64 552c111-40 230-43 344-12 102 27 202 76 311 88 169 19 325-46 476-114"/>
+    <path d="M174 710c134-70 282-78 423-41 138 36 258 105 407 96 83-5 160-35 238-62"/>
+  </g>
+  <g fill="#edf8fd" stroke="#72bade" stroke-width="5" filter="url(#softShadow)">
+    <path d="M592 176l92 26 34 82-39 75-88 2-54-72z"/>
+    <path d="M684 202l126 39 60 104-51 95-140-81 39-75z"/>
+    <path d="M537 289l54 72-26 126-124-16-15-101z"/>
+    <path d="M679 359l140 81-28 128-143 5-83-86 26-126z"/>
+    <path d="M441 471l124 16 83 86-18 104-162-19-73-88z"/>
+    <path d="M648 573l143-5 84 80-57 101-188-72z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#4f7890" font-size="32" opacity=".92">
+    <text x="596" y="292">NH</text>
+    <text x="752" y="342">ME</text>
+    <text x="485" y="422">VT</text>
+    <text x="650" y="495">MA</text>
+    <text x="492" y="598">CT</text>
+    <text x="724" y="650">RI</text>
+  </g>
+  <g>
+    <circle cx="699" cy="514" r="236" fill="url(#coverage)"/>
+    <circle cx="699" cy="514" r="158" fill="none" stroke="#159ee8" stroke-width="4" opacity=".32"/>
+    <circle cx="699" cy="514" r="86" fill="#159ee8" opacity=".18"/>
+    <path d="M699 423c49 0 89 40 89 89 0 70-89 154-89 154s-89-84-89-154c0-49 40-89 89-89z" fill="#159ee8" filter="url(#pinShadow)"/>
+    <circle cx="699" cy="512" r="32" fill="#fff"/>
+    <circle cx="699" cy="512" r="15" fill="#159ee8"/>
+    <text x="788" y="528" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="900" fill="#07304a">Boston</text>
+    <text x="791" y="574" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#55728d">service area</text>
+  </g>
+  <g fill="#0b78bb" opacity=".16">
+    <circle cx="232" cy="198" r="18"/>
+    <circle cx="1190" cy="218" r="14"/>
+    <circle cx="1082" cy="742" r="22"/>
+    <circle cx="340" cy="760" r="13"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#0b78bb" font-size="24" opacity=".55">
+    <text x="512" y="704">New England coverage</text>
+  </g>
+</svg>

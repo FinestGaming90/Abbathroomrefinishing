@@ -1,0 +1,58 @@
+[
+  {
+    "id": "google-maria-alejandra-restrepo",
+    "name": "Maria Alejandra Restrepo",
+    "rating": 5,
+    "text": "Amazing experience! My tub and tiles went from worn-out to looking brand new. The team was professional, quick, and thorough. The quality of the work is excellent, with a beautiful, glossy finish that looks like a new installation. Highly recommend for anyone wanting a fresh look without a costly remodel. Couldn't be happier!",
+    "source": "Google review",
+    "createdAt": "2025-04-01T12:00:00.000Z"
+  },
+  {
+    "id": "google-hector-i",
+    "name": "Hector I",
+    "rating": 5,
+    "text": "I had the bath tubs and tiles refinished in a few of my apartment complexes and was very impressed with the outcome. Very good work and they made sure everything came out perfect, I highly recommend. Will be having them do my personal home next as he told me no job is too big nor too small.",
+    "source": "Google review",
+    "createdAt": "2025-04-01T12:01:00.000Z"
+  },
+  {
+    "id": "google-ezequiel-de-leon",
+    "name": "Ezequiel De Leon",
+    "rating": 5,
+    "text": "I didn't think it was possible to bring my bathroom back to life! They did amazing job saving me a lot money also. Give me good confidence also with their guarantee. Thank you guys for the service 100% recommend!",
+    "source": "Google review",
+    "createdAt": "2025-04-01T12:02:00.000Z"
+  },
+  {
+    "id": "google-braulio-garrido",
+    "name": "Braulio Garrido",
+    "rating": 5,
+    "text": "I reached out to A&B Bathrooms for a job, they came out to the property and evaluated what I needed and returned the next day to do the job. More than happy with the outcome. Very professional and friendly.",
+    "source": "Google review",
+    "createdAt": "2025-04-01T12:03:00.000Z"
+  },
+  {
+    "id": "google-melvin",
+    "name": "Melvin",
+    "rating": 5,
+    "text": "Best bathtub refinish. Very responsible and professional! No complaints about his work!! Very clean and neat! Highly recommend!!",
+    "source": "Google review",
+    "createdAt": "2025-04-01T12:04:00.000Z"
+  },
+  {
+    "id": "google-corinne-lentoni",
+    "name": "Corinne Lentoni",
+    "rating": 5,
+    "text": "Ramon from A&B bathroom refinishing arrived on time and was very professional. He never stopped working and finished the job of repainting the bathtub in less time than anticipated. He covered the walls and floor to protect anything in ...",
+    "source": "Google review excerpt",
+    "createdAt": "2025-04-01T12:05:00.000Z"
+  },
+  {
+    "id": "google-jason-torres",
+    "name": "Jason Torres",
+    "rating": 5,
+    "text": "I recently had the pleasure of working with A&B Bathroom Refinishing, and I couldn't be more pleased with the experience. From start to finish, they were professional, efficient, and truly delivered on their promises. ...",
+    "source": "Google review excerpt",
+    "createdAt": "2025-04-01T12:06:00.000Z"
+  }
+]
